@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discovery Sound Garden | New website coming in 2027</title>
+<meta name="theme-color" content="#053527">
+<meta name="description" content="Our new website goes live in 2027. In the meantime, mix a song with six neighbors on a Brooklyn block.">
+<meta property="og:title" content="Discovery Sound Garden | New website coming in 2027">
+<meta property="og:description" content="Tap a window. Bring a Brooklyn block to life.">
+<meta property="og:type" content="website">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+<!-- Place approved analytics scripts here. No tracking is enabled by default. -->
+</head>
+<body>
+<header>
+<div class="mast">
+<div class="brand"><img src="brand.svg" width="35" height="54" alt="">Discovery<br>Sound Garden</div>
+<a href="https://www.instagram.com/discoverysoundgarden/" target="_blank" rel="noopener noreferrer" class="instagram" aria-label="Follow Discovery Sound Garden on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.7"/><circle cx="18" cy="6" r="1.3" stroke="none" fill="currentColor"/></svg>
+<span><span class="follow">Follow us on </span>Instagram</span></a>
+</div>
+<div class="launch">
+<h1>Our new website <span>goes live in <em>2027.</em></span></h1>
+<p>Until then, make a little music with the neighbors.</p>
+</div>
+</header>
+<main>
+<section class="intro">
+<div class="eyebrow"><i></i> Brooklyn, New York</div>
+<h2 class="game-title">Grow a <em>song.</em></h2>
+<p>Tap a window to add a musician. <br>Tap again to give them a break.</p>
+</section>
+<section class="scene" aria-label="Six musical windows">
+<canvas class="street" width="396" height="332" role="img" aria-label="A Brooklyn block at dusk. Six neighbors are home in their apartments."></canvas>
+<div id="windows"></div>
+</section>
+<section class="deck" aria-label="Playback">
+<div class="controls">
+<button id="play" class="primary"><svg viewBox="0 0 24 24" class="fill"><path d="M5 3 21 12 5 21Z"/></svg><span>Play all</span></button>
+<button id="shuffle" aria-label="Shuffle the mix" title="Shuffle"><svg viewBox="0 0 24 24"><path d="M2 6h3C11 6 13 18 19 18h3m-4-4 4 4-4 4M2 18h3q3 0 5-3m4-6q2-3 5-3h3m-4-4 4 4-4 4"/></svg></button>
+<button id="reset" title="Reset" aria-label="Reset the mix"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 3v7h7"/></svg></button>
+</div>
+<div class="track"><span class="trackName">Stoop at Dusk</span><span id="count">0 of 6</span></div>
+<div class="meter" aria-hidden="true"><i></i></div>
+<button id="mixer" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h10m4 0h4"/><circle cx="10" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg>Open mixer</button>
+<span id="status" role="status"></span>
+</section>
+</main>
+<noscript>Enable JavaScript to play the windows.</noscript>
+<footer><p>Discovery Sound Garden creates affordable opportunities for New Yorkers to learn, record and perform music.</p><div class="footer-links"><button id="about">About Garden Choir <svg viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button><a class="contact" href="mailto:admin@discoverysoundgarden.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contact us</a></div></footer>
+<dialog id="panel" aria-labelledby="mixTitle">
+<button class="close" aria-label="Close mixer">×</button><h2 id="mixTitle">Your mix</h2>
+<p>Switch parts on or off, adjust their volume, or listen to one on its own.</p>
+<div id="channels"></div>
+<div class="controls"><button class="primary" id="transport">Play</button><button id="done">Done</button></div>
+</dialog>
+<dialog id="choir" aria-labelledby="choirTitle">
+<button class="close" aria-label="Close">×</button>
+<h2 id="choirTitle">Garden Choir</h2>
+<p>Ever wondered what your voice sounds like in a room full of people singing together?</p>
+<p>At our New York City pop-up choir, we take one song, work through the parts and sing the arrangement together. You don’t need choir experience to join in.</p>
+<p>Follow Discovery Sound Garden for the next song and session details.</p>
+<a href="https://www.instagram.com/discoverysoundgarden/" target="_blank" rel="noopener noreferrer" class="primary instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.7"/><circle cx="18" cy="6" r="1.3" stroke="none" fill="currentColor"/></svg>Follow us on Instagram</a>
+</dialog>
+<script src="score.js"></script>
+<script src="neighbors.js"></script><script src="block.js"></script><script src="street.js"></script><script src="player.js"></script>
+</body></html>
+
+

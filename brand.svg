@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 243.49 368.35">
+  <defs>
+    <style>
+      .cls-1 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-3 {
+        stroke: #002418;
+        stroke-miterlimit: 10;
+        stroke-width: 8.64px;
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath-1);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-2" width="243.49" height="368.35"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="cls-2" width="243.49" height="368.35"/>
+    </clipPath>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="Artwork_33" data-name="Artwork 33">
+      <g class="cls-1">
+        <g class="cls-4">
+          <path class="cls-3" d="M108.23,25.6c-.05,23.04-.09,46.08-.14,69.12-10.9-5.97-36.23-19.73-45.8-38.26C36.88,7.21,107.58-15.41,108.23,25.6Z"/>
+          <path class="cls-3" d="M12.76,314.54c19.75,38.26,58.98,52.41,96.96,49.13,35.53-3.05,56.36-9.01,74.05-19.29,12.97-7.53,49.33-36.84,54.88-89.63,6.81-64.63-54.31-111.05-126.24-157.58-.85-.56-2.34-1.37-4.32-2.44-.16,87.89-.33,175.79-.49,263.68"/>
+          <path class="cls-3" d="M180.08,275.8c0,48.54-39.34,87.88-87.88,87.88S4.32,326.04,4.32,275.8s39.35-87.88,87.88-87.88,87.88,39.34,87.88,87.88"/>
+          <path class="cls-3" d="M107.93,115.39c-.05,23.04-.09,46.08-.14,69.12-10.9-5.97-36.23-19.73-45.8-38.26-25.42-49.25,45.28-71.87,45.93-30.87Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
